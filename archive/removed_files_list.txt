@@ -1,0 +1,55 @@
+TVS Credit Agentic Ticketing - Removed Files List
+==================================================
+
+This file documents files that were moved to the archive directory during the demo user selection feature implementation.
+
+Date: $(date)
+Branch: feat/demo-user-selection
+
+MOVED TO ARCHIVE:
+================
+
+1. tests/orchestrator.test.js.deprecated
+   - Reason: Legacy test file for old orchestrator API that was replaced by demo orchestrator
+   - Status: Deprecated and no longer used
+
+2. tests/demo-orchestrator.test.js
+   - Reason: Duplicate test file (also exists as .mjs version)
+   - Status: Redundant, keeping .mjs version for ESM compatibility
+
+3. tests/entityExtractor.test.js
+   - Reason: Legacy test file for old entity extractor that was replaced by .mjs version
+   - Status: Replaced by tests/entityExtractor.test.mjs
+
+4. src/lib/entityExtractor.js
+   - Reason: Legacy entity extractor replaced by improved .mjs version
+   - Status: Replaced by src/lib/entityExtractor.mjs with enhanced functionality
+
+5. data/qdrant_seed.jsonl
+   - Reason: Old seed data file replaced by demo-specific seed data
+   - Status: Replaced by data/qdrant_demo_seed.jsonl with curated demo documents
+
+6. scripts/seed-qdrant.mjs
+   - Reason: Old seeding script replaced by demo-specific seeding script
+   - Status: Replaced by scripts/seed-qdrant-demo.mjs
+
+7. scripts/seed-demo.js
+   - Reason: Old demo seeding script replaced by separate mongo and qdrant scripts
+   - Status: Replaced by scripts/seed-mongo-demo.mjs and scripts/seed-qdrant-demo.mjs
+
+REASON FOR REMOVAL:
+==================
+These files were removed as part of the demo user selection feature implementation to:
+- Clean up the codebase and remove redundant files
+- Ensure only the latest, improved versions are used
+- Maintain consistency with the ESM module system
+- Focus on demo-specific functionality
+
+All functionality has been preserved in the new files with enhanced features and better organization.
+
+IMPACT:
+=======
+- No breaking changes to existing functionality
+- All tests continue to pass with new implementations
+- Demo scenarios work with improved accuracy and user selection
+- Codebase is cleaner and more maintainable
